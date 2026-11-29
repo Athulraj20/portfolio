@@ -135,6 +135,12 @@ main{width:100%}
 .admin-status{padding:8px 0 19px;min-height:45px}
 .remove{color:#8e303a}
 #skills p + p,#education p + p{margin-top:8px}
+.study-card{display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:24px;align-items:center;margin-top:22px;padding:18px;background:var(--white);border:1px solid var(--rule);border-radius:8px;color:var(--ink)}
+.study-card:hover{text-decoration:none}
+.study-card:hover h3{text-decoration:underline;text-underline-offset:4px}
+.study-card img{width:100%;height:auto;border-radius:4px;border:1px solid var(--rule)}
+.study-card h3,.study-card p{margin:5px 0 9px}
+@media(max-width:640px){.study-card{grid-template-columns:1fr;gap:12px}}
 .certificates{margin-top:24px}
 .certificates ul{margin:9px 0 0;padding-left:20px}
 .certificates li + li{margin-top:6px}
