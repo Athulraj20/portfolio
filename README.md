@@ -14,7 +14,7 @@ The public CV includes the contact email and professional profile links. Replace
 
 ## Update the portfolio
 
-1. Open **Admin** in the portfolio footer.
+1. Open the [portfolio admin editor](https://athulraj20.github.io/portfolio/admin.html) directly.
 2. Use a GitHub [fine-grained token](https://github.com/settings/personal-access-tokens/new) scoped to the portfolio repository. Grant **Contents → Read and write**. GitHub checks the connected account’s repository permissions. The token stays in the current page’s memory.
 3. Connect to the repository and publishing branch. Edit the profile, experience or projects. **Add project** starts an upcoming project. Upcoming projects are visible in their own homepage section after publishing. Change the status to **Published** to move the project into the chosen homepage section.
 4. Select **Publish changes**. GitHub commits the update, then Pages rebuilds the site. Leave an existing project’s URL slug unchanged to preserve its shared link.
