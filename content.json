@@ -1,0 +1,152 @@
+{
+  "profile": {
+    "name": "Athulraj R",
+    "headline": "Data analytics & financial reporting",
+    "intro": "I’m Athulraj R, a data analyst in Bengaluru. My background in accounting and retail billing shapes how I reconcile records, compare performance and build reports.",
+    "location": "Bengaluru, India",
+    "email": "athulrajmv@outlook.com",
+    "linkedin": "https://www.linkedin.com/in/athul-raj-in",
+    "github": "https://github.com/Athulraj20",
+    "cv": "assets/Athul_Raj_CV.pdf",
+    "skills": "Power BI, DAX and Power Query for dashboards. SQL and Python for data preparation and analysis.\nAdvanced Excel, SAP FICO and Tally ERP9 for financial reporting and reconciliation.",
+    "education": "B.Com in Finance · Kannur University, 2017–2020\nData Analytics Professional Certificate · Udemy\nProfessional Diploma in SAP FICO & Accounting · G-TEC Education"
+  },
+  "experience": [
+    {
+      "dates": "Jul 2026 – present",
+      "role": "Data Analytics Intern",
+      "company": "Knovista Technologies Pvt. Ltd."
+    },
+    {
+      "dates": "Feb 2025 – Apr 2026",
+      "role": "Billing Executive",
+      "company": "Native Roots Retail Pvt. Ltd."
+    },
+    {
+      "dates": "Jul 2023 – Jan 2025",
+      "role": "Accountant",
+      "company": "La Serene Hotel"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "costa",
+      "title": "Costa Sales Explorer",
+      "category": "Financial reporting",
+      "tools": "Power BI",
+      "data": "Costa Limited’s 2024 and 2025 accounts; simulated store transactions",
+      "question": "What changed as Costa moved from an operating loss to a profit?",
+      "approach": "I compared Costa Limited’s annual accounts and used the operating result as the starting point for the report. A separate store-level analysis used simulated transactions to explore products and promotions.",
+      "finding": "Revenue grew 4.9%. The operating result moved from a £13.5m loss to a £20.4m profit, a £33.9m improvement across the two years.",
+      "note": "Store-level promotional results describe the simulation. The company-level financial figures come from reported accounts.",
+      "url": "https://github.com/Athulraj20/Costa_Sales_Explorer",
+      "caption": "Profit & Operations page from Costa Sales Explorer",
+      "image": "assets/costa.webp",
+      "placement": "report",
+      "status": "published",
+      "summary": "What changed as Costa moved from an operating loss to a profit?"
+    },
+    {
+      "slug": "credit",
+      "title": "India Retail Credit Explorer",
+      "category": "Banking",
+      "tools": "SQL and Power BI",
+      "data": "RBI state lending and bank-level credit card data",
+      "question": "How does retail lending vary by state, and how does card market share change by issuer?",
+      "approach": "I kept state lending balances and monthly issuer card counts in separate datasets. The Power BI report lets readers explore the two series at their own reporting frequency.",
+      "finding": "The state view compares outstanding balances by loan category. The issuer view tracks market share and net changes in outstanding cards over time.",
+      "note": "A change in cards outstanding includes cancellations. It measures net additions rather than gross new issuance.",
+      "url": "",
+      "caption": "State lending page from India Retail Credit Explorer",
+      "image": "assets/credit.webp",
+      "placement": "report",
+      "status": "published",
+      "summary": "How does retail lending vary by state, and how does card market share change by issuer?"
+    },
+    {
+      "slug": "uk",
+      "title": "UK Coffee & Food-to-Go Sales Comparison",
+      "category": "Retail benchmarking",
+      "tools": "Power BI",
+      "data": "FY2023–FY2025 brand reporting",
+      "question": "How can Starbucks UK, Greggs and Caffè Nero UK be compared across different financial calendars?",
+      "approach": "I compared revenue, profitability and store counts, using a shared overview and individual pages for each brand.",
+      "finding": "The report puts the three businesses side by side while preserving each brand’s reporting period and revenue coverage.",
+      "note": "Differences in year-end dates and accounting scope matter when interpreting the rankings.",
+      "url": "https://github.com/Athulraj20/UK-Coffee-Food-to-G-Sales-Comparison",
+      "caption": "Overview of the three UK brands",
+      "image": "assets/uk.webp",
+      "placement": "report",
+      "status": "published",
+      "summary": "How can Starbucks UK, Greggs and Caffè Nero UK be compared across different financial calendars?"
+    },
+    {
+      "slug": "bengaluru",
+      "title": "Bengaluru Retail Sales Dashboard",
+      "category": "Retail operations",
+      "tools": "Power BI, Power Query and DAX",
+      "data": "326,709 order lines across six stores",
+      "question": "How can six stores compare year-over-year performance when sales months were assigned incorrectly?",
+      "approach": "I linked order lines to their order records and used the actual order dates to correct the sales months. I then built measures using comparable reporting periods.",
+      "finding": "The dashboard lets a reader trace a change in sales from a store total to the products, customers and transactions behind it.",
+      "note": "The project describes improvements to the reporting logic. It does not estimate a sales increase from those changes.",
+      "url": "https://github.com/Athulraj20/Bangalore_Retail_sales_dashboard",
+      "caption": "",
+      "image": "",
+      "placement": "highlight",
+      "status": "published",
+      "summary": "I corrected sales-month assignments across 326,709 order lines so six stores could be compared over matching periods."
+    },
+    {
+      "slug": "fraud",
+      "title": "Credit Card Fraud Detection",
+      "category": "Risk analytics",
+      "tools": "Python and scikit-learn",
+      "data": "120,000 transactions",
+      "question": "Which model catches fraudulent transactions while limiting false alarms?",
+      "approach": "I compared logistic regression, a decision tree and a random forest. April through June was held out for testing.",
+      "finding": "The decision tree caught 5,718 of 5,765 fraud cases in the test set. It missed 47 and flagged 15 genuine transactions.",
+      "note": "These counts belong to the held-out test period. They provide a benchmark for evaluating later data.",
+      "url": "https://github.com/Athulraj20/credit-card-fraud-detection",
+      "caption": "",
+      "image": "",
+      "placement": "highlight",
+      "status": "published",
+      "summary": "I compared three models on 120,000 transactions, tracking both fraud caught and genuine transactions flagged."
+    },
+    {
+      "slug": "amazon",
+      "title": "Amazon Repeat Purchase Analysis",
+      "category": "Customer analytics",
+      "tools": "MySQL, Python and Power BI",
+      "data": "1.85 million purchase lines from 5,027 shoppers",
+      "question": "Can a model identify more non-returning shoppers than a first-day spending rule?",
+      "approach": "I grouped purchase lines into purchase days, measured return behaviour within 90 days and compared outreach rules on 507 held-out shoppers.",
+      "finding": "Logistic regression identified 35 non-returners in a shortlist of 101 shoppers. The first-day spending rule identified 34.",
+      "note": "The difference was one shopper at this shortlist size. A different cohort or outreach budget could change the comparison.",
+      "url": "https://github.com/Athulraj20/amazon-repeat-purchase-analysis",
+      "caption": "",
+      "image": "",
+      "placement": "other",
+      "status": "published",
+      "summary": "Can a model identify more non-returning shoppers than a first-day spending rule?"
+    },
+    {
+      "slug": "customer",
+      "title": "Coffee Customer Insights",
+      "category": "Customer segmentation",
+      "tools": "Python and Power BI",
+      "data": "14,988 customer profiles and 240 mock reviews",
+      "question": "Which customers appear at risk, and what topics drive sentiment in the sample reviews?",
+      "approach": "I grouped customer profiles by recency, purchase frequency and spending, and compared review sentiment by topic.",
+      "finding": "The retention page identifies groups for follow-up. The sentiment page shows how impressions differ across topics in the review sample.",
+      "note": "At risk is a segment label. The mock reviews illustrate the analysis and cannot establish real customer sentiment.",
+      "url": "https://github.com/Athulraj20/Coffee_Customer_Insights",
+      "caption": "Customer retention view showing the RFM segments",
+      "image": "assets/customer.webp",
+      "placement": "other",
+      "status": "published",
+      "summary": "Which customers appear at risk, and what topics drive sentiment in the sample reviews?"
+    }
+  ]
+}

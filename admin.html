@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Portfolio admin | Mist Blue</title>
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="admin.js"></script>
+</head>
+<body>
+  <header><a class="wordmark" href="index.html">Portfolio admin</a><nav aria-label="Admin navigation"><a href="index.html">View portfolio ↗</a></nav></header>
+  <main class="admin">
+    <section class="hero"><h1>Manage your portfolio</h1><p>Edit your profile, experience and projects. Publish updates with a GitHub account that can write to the portfolio repository.</p></section>
+    <form id="connect" class="admin-panel">
+      <h2>GitHub connection</h2>
+      <div class="fields">
+        <label>Repository <input id="repository" placeholder="Athulraj20/portfolio" pattern="[A-Za-z0-9-]+/[A-Za-z0-9_.-]+" required></label>
+        <label>Publishing branch <input id="branch" value="main" required></label>
+        <label class="wide">Fine-grained GitHub token <input id="token" type="password" autocomplete="off" required></label>
+      </div>
+      <p>Use a token scoped to this repository with Contents read and write permission. The editor keeps it in memory until you disconnect or refresh.</p>
+      <div class="actions"><button class="button" disabled>Connect</button><a class="inline" href="https://github.com/settings/personal-access-tokens/new">Create a token ↗</a></div>
+    </form>
+    <section id="connected" class="admin-panel" hidden>
+      <p id="account"></p><div class="actions"><button class="button" id="publish">Publish changes</button><button class="secondary" id="disconnect">Disconnect</button></div>
+    </section>
+    <p class="admin-status" id="status" role="status" aria-live="polite">Loading portfolio content…</p>
+    <div id="editor" hidden>
+      <div class="admin-tabs" role="navigation" aria-label="Edit section">
+        <button type="button" data-tab="profile" aria-pressed="true">Profile</button>
+        <button type="button" data-tab="experience" aria-pressed="false">Experience</button>
+        <button type="button" data-tab="projects" aria-pressed="false">Projects</button>
+      </div>
+      <div class="admin-panel" id="fields"></div>
+      <div class="actions admin-tools"><button id="export" class="secondary">Download content JSON</button></div>
+    </div>
+  </main>
+</body>
+</html>

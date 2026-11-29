@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Athulraj R’s portfolio of Power BI, data analytics and financial reporting projects.">
+  <title>Athulraj R | Data analytics &amp; financial reporting</title>
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="portfolio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="wordmark" id="name" href="#home">Athulraj R</a>
+    <nav aria-label="Main navigation">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a id="cv" download>Download CV</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <noscript><p>This portfolio requires JavaScript to load its project catalogue.</p></noscript>
+    <p id="loading" role="status">Loading portfolio…</p>
+    <div id="home" hidden>
+      <section class="hero">
+        <h1 id="headline"></h1><p id="intro"></p>
+        <div class="actions"><a class="button" href="#projects">Explore projects</a><a class="inline" href="#experience">View experience ↓</a></div>
+      </section>
+      <div class="pair">
+        <section id="experience"><h2 class="underlined">Experience</h2><div id="jobs"></div></section>
+        <section><h2 class="underlined">Project highlights</h2><div id="highlights"></div></section>
+      </div>
+      <section class="section" id="projects">
+        <div class="section-head"><h2>Selected reports</h2><span>Case studies</span></div>
+        <div class="cards" id="reports"></div>
+        <details class="extra" id="more"><summary>More analytics projects</summary><ul id="other"></ul></details>
+        <section class="section" id="upcoming" hidden><h2 class="underlined">Upcoming projects</h2><div id="planned"></div></section>
+      </section>
+      <section class="section qual">
+        <div><h2>Skills</h2><div id="skills"></div></div>
+        <div><h2>Education &amp; qualifications</h2><div id="education"></div></div>
+      </section>
+    </div>
+    <article id="case" hidden></article>
+  </main>
+  <footer id="contact" hidden>
+    <div><strong id="contact-name"></strong><small id="location"></small></div>
+    <div class="links"><a id="email">Email</a><a id="linkedin">LinkedIn ↗</a><a id="github">GitHub ↗</a><a href="admin.html">Admin</a></div>
+  </footer>
+</body>
+</html>
