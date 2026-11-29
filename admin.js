@@ -13,6 +13,7 @@ const profileFields = [
   ["location","Location"], ["email","Email","email"], ["linkedin","LinkedIn URL","url"],
   ["github","GitHub URL","url"], ["cv","CV URL or repository asset path"],
   ["skills","Skills, one paragraph per line","textarea"], ["education","Education, one item per line","textarea"],
+  ["certificates","Certificates, one per line (title | HTTPS link)","textarea"],
 ];
 const experienceFields = [["role","Role"],["company","Company"],["dates","Dates"]];
 const projectFields = [

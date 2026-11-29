@@ -135,6 +135,9 @@ main{width:100%}
 .admin-status{padding:8px 0 19px;min-height:45px}
 .remove{color:#8e303a}
 #skills p + p,#education p + p{margin-top:8px}
+.certificates{margin-top:24px}
+.certificates ul{margin:9px 0 0;padding-left:20px}
+.certificates li + li{margin-top:6px}
 @media(max-width:640px){
   .admin-panel{padding:16px}
   .fields{grid-template-columns:1fr}

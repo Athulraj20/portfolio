@@ -1,4 +1,4 @@
-import { safeUrl } from "./content.js";
+import { certificateEntries, safeUrl } from "./content.js";
 
 const byId = id => document.getElementById(id);
 const home = byId("home");
@@ -67,6 +67,14 @@ function renderPortfolio({profile, experience, projects}) {
   for (const id of ["skills", "education"]) {
     byId(id).replaceChildren(...(profile[id] || "").split("\n").filter(Boolean).map(line => node("p", line)));
   }
+  const certificates = certificateEntries(profile.certificates).filter(entry => entry.title && entry.url);
+  const certificateList = byId("certificate-list");
+  for (const certificate of certificates) {
+    const item = node("li");
+    item.append(link(certificate.title, certificate.url));
+    certificateList.append(item);
+  }
+  byId("certificates").hidden = certificates.length === 0;
   setLink("cv", safeUrl(profile.cv, true));
   setLink("github", safeUrl(profile.github));
   setLink("linkedin", safeUrl(profile.linkedin));

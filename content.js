@@ -25,12 +25,22 @@ export function safeUrl(value, allowRelative = false) {
   return "";
 }
 
+export function certificateEntries(value) {
+  return (value || "").split("\n").filter(line => line.trim()).map(line => {
+    const [title = "", url = ""] = line.split("|");
+    return {title:title.trim(), url:safeUrl(url.trim())};
+  });
+}
+
 export function contentErrors(data) {
   const errors = [];
   if (!data?.profile || !Array.isArray(data.experience) || !Array.isArray(data.projects)) {
     return ["Content must include a profile, experience list and project list."];
   }
   const { profile, projects, experience } = data;
+  if (certificateEntries(profile.certificates).some(entry => !entry.title || !entry.url)) {
+    errors.push("Enter each certificate as a title followed by a vertical bar and an HTTPS link.");
+  }
   for (const key of ["name", "headline", "intro"]) {
     if (!profile[key]?.trim()) errors.push("Profile requires " + key + ".");
   }
