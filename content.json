@@ -31,6 +31,23 @@
   ],
   "projects": [
     {
+      "slug": "microsoft-financial-sample-power-bi",
+      "title": "Microsoft Financial Sample | Sales and Profit Analysis",
+      "category": "Financial reporting",
+      "tools": "MySQL, Power BI",
+      "data": "Microsoft Financial Sample workbook",
+      "question": "Which products and customer segments drive sales and profit?",
+      "approach": "I prepared the Microsoft Financial Sample in MySQL and built a two-page Power BI report. Sales Overview tracks monthly sales and profit, discounts and quarterly product mix. Sales Growth & Market Mix compares results by month, product, country, discount band and customer segment.",
+      "finding": "The cleaned sample recorded 118.73 million in net sales and 16.89 million in profit, for an overall profit margin of 14.23%. All six products were profitable overall, while each recorded a loss in the Enterprise segment. Carretera had the largest Enterprise loss at 222,711.87.",
+      "note": "The verified overall margin is 14.23%, calculated by dividing total profit by total net sales. The Profit Margin card in the screenshot and current Power BI file displays 223.9 and needs to be linked to the weighted margin measure.",
+      "url": "https://github.com/Athulraj20/microsoft-financial-sample-power-bi",
+      "caption": "Sales Overview dashboard showing monthly results, discount bands, quarterly product mix and product profitability. See the report note for the corrected margin.",
+      "image": "assets/microsoft-financial-sample.png",
+      "placement": "report",
+      "status": "published",
+      "summary": "A two-page Power BI report on sales, discounts and profitability, built from the Microsoft Financial Sample prepared in MySQL."
+    },
+    {
       "slug": "costa",
       "title": "Costa Sales Explorer",
       "category": "Financial reporting",
