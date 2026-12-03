@@ -31,6 +31,23 @@
   ],
   "projects": [
     {
+      "slug": "india-qsr-insights",
+      "title": "India QSR Insights | McDonald’s vs Burger King",
+      "category": "Restaurant performance",
+      "tools": "SQL in Databricks, Power BI",
+      "data": "Quarterly operations and campaign disclosures from Westlife Foodworld and Restaurant Brands Asia",
+      "question": "Does having more restaurants translate into higher sales?",
+      "approach": "I cleaned and validated quarterly operations and campaign disclosures using SQL in Databricks, then built a three-page Power BI report. Overview introduces the brands and their reporting markets. Performance uses custom animated visuals to explore sales, same-store sales growth and restaurant expansion. Offers & Response tracks seven company-reported initiatives, including McDonald’s Merry Meal merchandise selling out in six days and Burger King reporting a 7% year-over-year increase in app-only deal-claim frequency.",
+      "finding": "In Q4 FY26, McDonald’s West & South India reported ₹655.36 crore in sales across 478 restaurants, or ₹1.37 crore per restaurant. Burger King India reported ₹573.50 crore across 581 restaurants, or ₹0.99 crore per restaurant. McDonald’s reported higher sales with a smaller restaurant network in this comparison.",
+      "note": "Restaurant counts measure network size, while sales per restaurant adds a measure of sales productivity across the respective reporting markets. Each campaign result retains its own company-reported measure and period.",
+      "url": "",
+      "caption": "Overview page from the India QSR Insights Power BI dashboard.",
+      "image": "assets/india-qsr-insights.png",
+      "placement": "report",
+      "status": "published",
+      "summary": "A Power BI comparison of quarterly sales, restaurant expansion and offer response at McDonald’s West & South India and Burger King India."
+    },
+    {
       "slug": "microsoft-financial-sample-power-bi",
       "title": "Microsoft Financial Sample | Sales and Profit Analysis",
       "category": "Financial reporting",
